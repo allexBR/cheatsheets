@@ -2,7 +2,7 @@
 
 Graylog WebUI > System (menu) > Pipelines<br/>
 
-<img width="962" height="505" alt="image" src="https://github.com/user-attachments/assets/bf76cf37-70b1-475e-b400-13fc90f9f273" /><br/>
+<img width="962" height="502" alt="image" src="https://github.com/user-attachments/assets/9d994951-8b88-4e1f-b73f-3a6b229d8aa9" /><br/>
 
 <br/>
 
