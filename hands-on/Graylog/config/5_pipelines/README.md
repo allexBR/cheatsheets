@@ -12,7 +12,11 @@
 
 <br/>
 
-2. Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adapter
+2. Graylog WebUI > System (menu) > Pipelines > Manage rules > Create pipeline rule
+
+<img width="1916" height="317" alt="image" src="https://github.com/user-attachments/assets/b1bc4011-0735-4483-b82a-9e593342c5fd" /><br/>
+
+<img width="1917" height="790" alt="image" src="https://github.com/user-attachments/assets/078de132-3237-470a-abe9-8f16f9068030" /><br/>
 
 ### # IPdata Data Adapter
 
