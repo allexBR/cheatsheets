@@ -39,6 +39,8 @@
 
 <br/>
 
+<br/>
+
 # Wazuh server (configuration)
 <br/>
 
@@ -116,6 +118,7 @@ systemctl enable fluent-bit
 systemctl start fluent-bit
 ```
 <br/>
+
 ```
 tail -f /var/log/td-agent-bit.log
 ```
