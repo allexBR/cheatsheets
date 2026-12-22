@@ -30,7 +30,7 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 
 <img width="1181" height="382" alt="image" src="https://github.com/user-attachments/assets/b1cbda64-47a6-4a41-88ac-d238540b2b78" /><br/>
 
-### # IPdata Data Adapter
+### # IPdata Data Adapter ##
 
 ```
 • Data Adapter Type: HTTP JSONPath
@@ -44,7 +44,7 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 • Multi value JSONPath: $
 ```
 
-### # IPdata Cache
+### # IPdata Cache ##
 
 ```
 • Cache Type: Node-local, in-memory cache
@@ -57,7 +57,7 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 • Expire after access: 24 hours
 ```
 
-### # IPdata Lookup Table
+### # IPdata Lookup Table ##
 
 ```
 • Title: IPdata
@@ -69,7 +69,7 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 ---
 <br/>
 
-## Criminal IP Data Adapter ##
+### # Criminal IP Data Adapter ##
 
 ```
 • Configure Adapter: HTTP JSONPath
@@ -86,7 +86,7 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 	x-api-key	<CRIMINAL-IP_API_KEY>
 ```
 
-## Criminal IP Cache ##
+### # Criminal IP Cache ##
 
 ```
 • Cache Type: Node-local, in-memory cache
@@ -97,7 +97,7 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 • Expire after access: 24 hours
 ```
 
-## Criminal IP Lookup Table ##
+### # Criminal IP Lookup Table ##
 
 ```
 • Title: Criminal-IP
@@ -109,7 +109,7 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 ---
 <br/>
 
-## AbuseIPDB Data Adapter ##
+### # AbuseIPDB Data Adapter ##
 
 ```
 • Configure Adapter: HTTP JSONPath
@@ -127,7 +127,7 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
     Accept          application/json
 ```
 
-## AbuseIPDB Cache ##
+### # AbuseIPDB Cache ##
 
 ```
 • Cache Type: Node-local, in-memory cache
@@ -138,7 +138,7 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 • Expire after access: 24 hours
 ```
 
-## AbuseIPDB Lookup Table ##
+### # AbuseIPDB Lookup Table ##
 
 ```
 • Title: AbuseIPDB
