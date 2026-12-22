@@ -16,7 +16,6 @@ Graylog WebUI > System (menu) > Content Packs
 <br/>
 
 ---
-
 <br/>
 
 ### # Creating Lookup Tables in Graylog:
@@ -29,8 +28,6 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 ### (1) Create Data Adapter -> (2) Create Cache -> (3) Create Lookup Table<br/>
 
 <img width="1181" height="382" alt="image" src="https://github.com/user-attachments/assets/b1cbda64-47a6-4a41-88ac-d238540b2b78" /><br/>
-
-<br/>
 
 <br/>
 
