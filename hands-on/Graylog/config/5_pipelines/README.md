@@ -60,6 +60,9 @@ end
 ```
 ✅ Create rule
 ```
+<br/>
+
+---
 
 ### # Criminal-IP Pipeline Manage Rule
 
@@ -97,6 +100,9 @@ end
 ```
 ✅ Create rule
 ```
+<br/>
+
+---
 
 ### # AbuseIPDB Pipeline Manage Rule
 
@@ -127,4 +133,31 @@ end
 ```
 ✅ Create rule
 ```
+<br/>
 
+---
+
+### # GreyNoise Pipeline Manage Rule
+
+**Rule source:**
+```
+rule "GreyNoise Enrichment"
+
+when
+    has_field("data_srcip")
+
+then
+    let feed = lookup(
+        lookup_table: "greynoise",
+        key: to_string($message.data_srcip)
+    );
+
+    set_field("intel_feed_greynoise_classification", feed["classification"]);
+    set_field("intel_feed_greynoise_noise", feed["noise"]);
+    set_field("intel_feed_greynoise_riot", feed["riot"]);
+
+end
+```
+```
+✅ Create rule
+```
