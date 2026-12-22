@@ -11,6 +11,10 @@ Graylog WebUI > System (menu) > Content Packs
 
 <br/>
 
+<img width="1917" height="807" alt="image" src="https://github.com/user-attachments/assets/1829d322-432c-4bde-a8eb-29b6b58664b3" /><br/>
+
+<br/>
+
 ### # Creating Lookup Tables in Graylog:
 
 Graylog WebUI > System (menu) > Lookup Tables<br/>
