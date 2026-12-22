@@ -2,6 +2,8 @@
 
 1. Graylog WebUI > Login > System (menu) > Inputs<br/>
 
+<img width="1265" height="922" alt="image" src="https://github.com/user-attachments/assets/6eee813d-092f-4efc-80cf-4d3a48e68fae" /><br/>
+
 2. Start a new input by selecting: Raw/Plaintext TCP<br/>
 
 <br/>
