@@ -49,7 +49,7 @@ These installation steps also include installation of OpenSearch so that you can
 ***Prerequisites:***
 <br/>
 
-<img width="1189" height="548" alt="image" src="https://github.com/user-attachments/assets/f68809d5-aedd-41c7-adcd-e381a543be32" /><br/>
+<img width="1077" height="453" alt="image" src="https://github.com/user-attachments/assets/f1172e79-5f5c-4b52-afc2-1818c9f808af" /><br/>
 
 <br/>
 
