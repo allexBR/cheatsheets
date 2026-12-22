@@ -69,8 +69,43 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 • Name: ipdata
 ```
 
+---
 
+## Criminal IP Data Adapter ##
 
+```
+• Configure Adapter: HTTP JSONPath
+```
+```
+• Title: Criminal-IP
+• Description: 
+• Name: criminalip-api
+• Lookup URL: https://api.criminalip.io/v1/asset/ip/report?ip=${key}
+• Single value JSONPath: $.score.inbound
+• Multi value JSONPath: $
+• HTTP Headers:
+	Name		Value
+	x-api-key	<CRIMINAL-IP_API_KEY>
+```
+
+## Criminal IP Cache ##
+
+```
+• Cache Type: Node-local, in-memory cache
+• Title: Criminal-IP Cache
+• Description: 
+• Name: criminalip-api-cache
+• Maximum entries: 1000
+• Expire after access: 24 hours
+```
+
+## Criminal IP Lookup Table ##
+
+```
+• Title: Criminal-IP
+• Description: Helps uncover exposed assets, detect malicious infrastructure, and reduce risk by integrating context-rich threat intelligence.
+• Name: criminalip
+```
 
 
 
