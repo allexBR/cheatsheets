@@ -30,6 +30,8 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 
 <img width="1181" height="382" alt="image" src="https://github.com/user-attachments/assets/b1cbda64-47a6-4a41-88ac-d238540b2b78" /><br/>
 
+<br/>
+
 Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adapter
 
 ### # IPdata Data Adapter
@@ -149,5 +151,37 @@ Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adap
 • Description: Checks and identify IP addresses that have been associated with malicious activity online.
 • Name: abuseipdb
 ```
+<br/>
 
+---
 
+### # GreyNoise Data Adapter
+
+```
+• Configure Adapter: GreyNoise Quick IP Lookup
+```
+```
+• Title: GreyNoise
+• Description: 
+• Name: greynoise-api
+• API Token: 
+```
+
+### # GreyNoise Cache
+
+```
+• Cache Type: Node-local, in-memory cache
+• Title: GreyNoise Cache
+• Description: 
+• Name: greynoise-api-cache
+• Maximum entries: 1000
+• Expire after access: 24 hours
+```
+
+### # GreyNoise Lookup Table
+
+```
+• Title: GreyNoise
+• Description: Lookup indicators for the given key and returns the values for the IP Quick Context endpoint.
+• Name: greynoise
+```
