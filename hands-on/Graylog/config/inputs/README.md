@@ -2,7 +2,7 @@
 
 1. Graylog WebUI > Login > System (menu) > Inputs<br/>
 
-<img width="1265" height="922" alt="image" src="https://github.com/user-attachments/assets/6eee813d-092f-4efc-80cf-4d3a48e68fae" /><br/>
+<img width="962" height="412" alt="image" src="https://github.com/user-attachments/assets/7023f993-92ef-4f15-af8f-adb881aa84b0" /><br/>
 
 2. Start a new input by selecting: Raw/Plaintext TCP and click Launch new input button<br/>
 
