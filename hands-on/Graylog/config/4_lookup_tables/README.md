@@ -15,6 +15,10 @@ Graylog WebUI > System (menu) > Content Packs
 
 <br/>
 
+---
+
+<br/>
+
 ### # Creating Lookup Tables in Graylog:
 
 Graylog WebUI > System (menu) > Lookup Tables<br/>
