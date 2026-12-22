@@ -164,7 +164,7 @@ Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adap
 • Title: GreyNoise
 • Description: 
 • Name: greynoise-api
-• API Token: 
+• API Token: <GREYNOISE_API_KEY>
 ```
 
 ### # GreyNoise Cache
