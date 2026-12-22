@@ -32,13 +32,17 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 
 ### # IPdata Data Adapter
 
+```
 • Data Adapter Type: HTTP JSONPath<br/>
-• Title: IPdata<br/>
-• Description: <br/>
-• Name: ipdata-api<br/>
-• Lookup URL: https://api.ipdata.co/${key}?api-key=<INSERT_IPDATA_API_KEY><br/>
-• Single value JSONPath: $.country_name<br/>
-• Multi value JSONPath: $<br/>
+```
+```
+• Title: IPdata
+• Description: 
+• Name: ipdata-api
+• Lookup URL: https://api.ipdata.co/${key}?api-key=<IPDATA_API_KEY>
+• Single value JSONPath: $.country_name
+• Multi value JSONPath: $
+```
 
 ### # IPdata Cache
 
