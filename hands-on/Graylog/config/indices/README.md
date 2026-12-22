@@ -10,32 +10,24 @@
 
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/c51a2e7f-9a11-4be7-8689-444915470fb2" /><br/>
 
+### # Create Index Set<br/>
 
 • Title: Wazuh Events<br/>
-
 • Description: This index stores events created by and related to the Wazuh.<br/>
-
 • Index prefix: wazuh-alerts<br/>
-
 • Index Shards: 4<br/>
-
 • Index Replicas: 0<br/>
-
 • Field type refresh interval: 5 seconds<br/>
 
 <br/>
 
 <br/>
 
-Rotation & Retention > Select: Legacy (Deprecated)<br/>
+### # Rotation & Retention > Select: Legacy (Deprecated)<br/>
 
 • Rotation strategy: Index Size<br/>
-
 • Max index size: 10737418240 bytes (10.0GiB)<br/>
-
 • Index retention strategy: Delete<br/>
-
 • Max number of indices: 10<br/>
-
 • Index field type profile: Not set<br/>
 
