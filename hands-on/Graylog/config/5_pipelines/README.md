@@ -58,7 +58,7 @@ then
 end
 ```
 ```
-Create rule
+✅ Create rule
 ```
 
 ### # Criminal-IP Pipeline Manage Rule
@@ -95,7 +95,7 @@ then
 end
 ```
 ```
-Create rule
+✅ Create rule
 ```
 
 ### # AbuseIPDB Pipeline Manage Rule
@@ -125,6 +125,6 @@ then
 end
 ```
 ```
-Create rule
+✅ Create rule
 ```
 
