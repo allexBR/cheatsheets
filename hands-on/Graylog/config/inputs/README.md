@@ -1,8 +1,8 @@
 ### # Configuring Wazuh log ingestion for Graylog:
 
-Graylog WebUI > Login> System (menu) > Inputs<br/>
+1. Graylog WebUI > Login> System (menu) > Inputs<br/>
 
-Start a new input by selecting: Raw/Plaintext TCP<br/>
+2. Start a new input by selecting: Raw/Plaintext TCP<br/>
 
 OBS: There's no need to change the default settings!<br/>
      Give it the title: 'Wazuh Events via Fluent Bit' and select Save. The Graylog will now accept TCP messages on port 5555.<br/>
