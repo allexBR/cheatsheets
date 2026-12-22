@@ -15,6 +15,8 @@
 
 2. Graylog WebUI > Streams (menu) > Select 'Wazuh Alerts' box > Click on 'More' buttom > Select Quick Add Rule option<br/>
 
+<img width="1916" height="912" alt="image" src="https://github.com/user-attachments/assets/7212bc27-5b6d-4a17-982d-85105720a3bb" /><br/>
+
 • Field: log_type<br/>
 • Type: match exactly<br/>
 • Value: wazuh<br/>
