@@ -30,6 +30,8 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 
 <img width="1181" height="382" alt="image" src="https://github.com/user-attachments/assets/b1cbda64-47a6-4a41-88ac-d238540b2b78" /><br/>
 
+Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adapter
+
 ### # IPdata Data Adapter
 
 ```
@@ -67,6 +69,8 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 <br/>
 
 ---
+
+Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adapter
 
 ### # Criminal IP Data Adapter
 
@@ -106,6 +110,8 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 <br/>
 
 ---
+
+Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adapter
 
 ### # AbuseIPDB Data Adapter
 
