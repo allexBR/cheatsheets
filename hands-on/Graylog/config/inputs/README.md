@@ -4,9 +4,9 @@
 
 <img width="1265" height="922" alt="image" src="https://github.com/user-attachments/assets/6eee813d-092f-4efc-80cf-4d3a48e68fae" /><br/>
 
-2. Start a new input by selecting: Raw/Plaintext TCP<br/>
+2. Start a new input by selecting: Raw/Plaintext TCP and click Launch new input buttom<br/>
 
-<img width="1047" height="772" alt="image" src="https://github.com/user-attachments/assets/385e6861-9376-4354-9886-aa957a8e9cbc" />
+<img width="1620" height="1027" alt="image" src="https://github.com/user-attachments/assets/004b46d6-a91c-40d8-8fe4-5396a818fd0c" /><br/>
 
 <br/>
 
