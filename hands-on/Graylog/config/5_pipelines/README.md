@@ -161,3 +161,35 @@ end
 ```
 ✅ Create rule
 ```
+<br/>
+
+---
+
+### # OTX-IP Pipeline Manage Rule
+
+**Rule source:**
+```
+rule "OTX IP Lookup"
+
+when
+    has_field("data_srcip")
+    
+then
+    let feed = lookup(
+        lookup_table: "otx-api-ip",
+        key: to_string($message.data_srcip)
+    );
+
+    set_field("intel_feed_otx_accuracy_radius", feed["accuracy_radius"]);
+    set_field("intel_feed_otx_false_positive", feed["false_positive"]);
+    set_field("intel_feed_otx_flag_title", feed["flag_title"]);
+    //set_field("intel_feed_otx_pulse_info", feed["pulse_info"]);
+    set_field("intel_feed_otx_reputation", feed["reputation"]);
+    set_field("intel_feed_otx_sections", feed["sections"]);
+    set_field("intel_feed_otx_validation", feed["validation"]);
+
+end
+```
+```
+✅ Create rule
+```
