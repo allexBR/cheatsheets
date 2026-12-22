@@ -16,16 +16,18 @@
 
 <br/>
 
-<img width="1917" height="802" alt="image" src="https://github.com/user-attachments/assets/86c17200-ffc0-4f9d-80b7-00e18028baf8" /><br/>
-
-<br/>
-
-
 Graylog WebUI > Login> System (menu) > Inputs > Click on 'More' buttom > select 'Add static field'
 
-• Field name: log_type
+• Field name: log_type<br/>
 • Field value: wazuh
 <br/>
+
+<img width="1917" height="802" alt="image" src="https://github.com/user-attachments/assets/86c17200-ffc0-4f9d-80b7-00e18028baf8" /><br/>
+
+
+
+
+
 
 
 
