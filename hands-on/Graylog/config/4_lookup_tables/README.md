@@ -19,34 +19,43 @@ Graylog WebUI > System (menu) > Content Packs
 
 Graylog WebUI > System (menu) > Lookup Tables<br/>
 
+<img width="967" height="492" alt="image" src="https://github.com/user-attachments/assets/d25f21a1-511c-4fa6-afb3-7c4839cd54cb" /><br/>
 
 
-2. Start a new input by selecting: Raw/Plaintext TCP and click Launch new input button<br/>
+Create Data Adapter -> Create Cache -> Create Lookup Table -> Create Pipeline (Manage Rule)<br/>
 
+### ## IPdata Data Adapter ##
 
-
-<br/>
-
-<br/>
-
-> [!NOTE]
-> There's no need to change the default settings!<br/>
-> Give it the title: 'Wazuh Events via Fluent Bit' and click Launch input button. The Graylog will now accept TCP messages on port 5555.<br/>
-
-
-
-<br/>
-
-3. Graylog WebUI > Login> System (menu) > Inputs > Click on 'More' buttom > select 'Add static field'
+• Configure Adapter: HTTP JSONPath<br/>
+• Title: IPdata<br/>
+• Description: <br/>
+• Name: ipdata-api<br/>
+• Lookup URL: https://api.ipdata.co/${key}?api-key=<INSERT_IPDATA_API_KEY><br/>
+• Single value JSONPath: $.country_name<br/>
+• Multi value JSONPath: $<br/>
 
 <br/>
 
+### ## IPdata Cache ##
 
+• Cache Type: Node-local, in-memory cache<br/>
+• Title: IPdata Cache<br/>
+• Description: <br/>
+• Name: ipdata-api-cache<br/>
+• Maximum entries: 1000<br/>
+• Expire after access: 24 hours<br/>
 
-
-• Field name: log_type<br/>
-• Field value: wazuh
 <br/>
+
+## IPdata Lookup Table ##
+
+• Title: IPdata<br/>
+• Description: Allows you to lookup the approximate location of any IP Address and also provide, aggregated Open Source threat intelligence data, etc.<br/>
+• Name: ipdata<br/>
+
+
+
+
 
 
 
