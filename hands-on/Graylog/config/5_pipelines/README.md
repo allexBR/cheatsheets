@@ -20,11 +20,11 @@
 
 <img width="1917" height="811" alt="image" src="https://github.com/user-attachments/assets/7897702d-5989-4406-9709-6bcdf75091f8" /><br/>
 
-### # IPdata Data Adapter
+### # IPdata Pipeline Manage Rule
 
 **Rule source:**
 ```
-rule "IPData IP Lookup"
+rule "IPData Enrichment"
 
 when
     has_field("data_srcip")
@@ -58,18 +58,73 @@ then
 end
 ```
 ```
-Create Rule
+Create rule
 ```
 
-### # IPdata Cache
+### # Criminal-IP Pipeline Manage Rule
 
+**Rule source:**
 ```
-• Cache Type: Node-local, in-memory cache
+rule "Criminal-IP Enrichment"
+
+when
+    has_field("data_srcip")
+    
+then
+    let feed = lookup(
+        lookup_table: "criminalip",
+        key: to_string($message.data_srcip)
+    );
+
+    let issues = to_map(feed["issues"]);
+    let score = to_map(feed["score"]);
+
+    set_field("intel_feed_criminalip_is_vpn", issues["is_vpn"]);
+    set_field("intel_feed_criminalip_is_cloud", issues["is_cloud"]);
+    set_field("intel_feed_criminalip_is_tor", issues["is_tor"]);
+    set_field("intel_feed_criminalip_is_proxy", issues["is_proxy"]);
+    set_field("intel_feed_criminalip_is_hosting", issues["is_hosting"]);
+    set_field("intel_feed_criminalip_is_mobile", issues["is_mobile"]);
+    set_field("intel_feed_criminalip_is_darkweb", issues["is_darkweb"]);
+    set_field("intel_feed_criminalip_is_scanner", issues["is_scanner"]);
+    set_field("intel_feed_criminalip_is_snort", issues["is_snort"]);
+
+    set_field("intel_feed_criminalip_score_inbound", score["inbound"]);
+    set_field("intel_feed_criminalip_score_outbound", score["outbound"]);
+
+end
 ```
 ```
-• Title: IPdata Cache
-• Description: 
-• Name: ipdata-api-cache
-• Maximum entries: 1000
-• Expire after access: 24 hours
+Create rule
 ```
+
+### # AbuseIPDB Pipeline Manage Rule
+
+**Rule source:**
+```
+rule "AbuseIPDB Enrichment"
+
+when
+    has_field("data_srcip")
+    
+then
+    let feed = lookup("abuseipdb", to_string($message.data_srcip));
+
+    set_field("intel_feed_abuseipdb_confidenceScore", feed["abuseConfidenceScore"]);
+    //set_field("intel_feed_abuseipdb_countryCode", feed["countryCode"]);
+    set_field("intel_feed_abuseipdb_usageType", feed["usageType"]);
+    set_field("intel_feed_abuseipdb_domain", feed["domain"]);
+    //set_field("intel_feed_abuseipdb_isp", feed["isp"]);
+    //set_field("intel_feed_abuseipdb_isPublic", feed["isPublic"]);
+    set_field("intel_feed_abuseipdb_isWhitelisted", feed["isWhitelisted"]);
+    set_field("intel_feed_abuseipdb_isTor", feed["isTor"]);
+    set_field("intel_feed_abuseipdb_totalReports", feed["totalReports"]);
+    set_field("intel_feed_abuseipdb_lastReportedAt", feed["lastReportedAt"]);
+    //set_field("intel_feed_abuseipdb_numDistinctUsers", feed["numDistinctUsers"]);
+    
+end
+```
+```
+Create rule
+```
+
