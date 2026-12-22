@@ -24,12 +24,11 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 
 <img width="967" height="492" alt="image" src="https://github.com/user-attachments/assets/d25f21a1-511c-4fa6-afb3-7c4839cd54cb" /><br/>
 
+<br/>
 
 ### (1) Create Data Adapter -> (2) Create Cache -> (3) Create Lookup Table<br/>
 
 <img width="1181" height="382" alt="image" src="https://github.com/user-attachments/assets/b1cbda64-47a6-4a41-88ac-d238540b2b78" /><br/>
-
-<br/>
 
 ### # IPdata Data Adapter
 
