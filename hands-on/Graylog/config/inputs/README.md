@@ -6,6 +6,8 @@
 
 2. Start a new input by selecting: Raw/Plaintext TCP<br/>
 
+<img width="1047" height="772" alt="image" src="https://github.com/user-attachments/assets/385e6861-9376-4354-9886-aa957a8e9cbc" />
+
 <br/>
 
 > [!NOTE]
