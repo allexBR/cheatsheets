@@ -12,17 +12,11 @@
 
 <br/>
 
-<br/>
-
 > [!NOTE]
 > There's no need to change the default settings!<br/>
 > Give it the title: 'Wazuh Events via Fluent Bit' and select Save. The Graylog will now accept TCP messages on port 5555.<br/>
 
 <img width="1620" height="1027" alt="image" src="https://github.com/user-attachments/assets/004b46d6-a91c-40d8-8fe4-5396a818fd0c" /><br/>
-
-<br/>
-
-<img width="692" height="907" alt="image" src="https://github.com/user-attachments/assets/7cadd6df-864d-4d6c-bb17-ae2165ae41be" /><br/>
 
 <br/>
 
