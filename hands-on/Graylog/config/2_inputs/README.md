@@ -33,11 +33,16 @@
 
 <img width="752" height="450" alt="image" src="https://github.com/user-attachments/assets/3daba352-a260-4fd8-ab1a-c45030650a12" />
 
+<br/>
 
-### Wazuh server (configuration)
+# Wazuh server (configuration)
 <br/>
 
 ### # Install Fluent Bit in Wazuh Manager:
+
+<br/>
+
+<br/>
 
 > [!NOTE]
 > Fluent Bit reads the alerts.json file and sends its entries to Graylog.<br/>
