@@ -30,10 +30,14 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 
 <img width="1181" height="382" alt="image" src="https://github.com/user-attachments/assets/b1cbda64-47a6-4a41-88ac-d238540b2b78" /><br/>
 
+<br/>
+
+<br/>
+
 ### # IPdata Data Adapter
 
 ```
-• Data Adapter Type: HTTP JSONPath<br/>
+• Data Adapter Type: HTTP JSONPath
 ```
 ```
 • Title: IPdata
@@ -46,19 +50,24 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 
 ### # IPdata Cache
 
-• Cache Type: Node-local, in-memory cache<br/>
-• Title: IPdata Cache<br/>
-• Description: <br/>
-• Name: ipdata-api-cache<br/>
-• Maximum entries: 1000<br/>
-• Expire after access: 24 hours<br/>
+```
+• Cache Type: Node-local, in-memory cache
+```
+```
+• Title: IPdata Cache
+• Description: 
+• Name: ipdata-api-cache
+• Maximum entries: 1000
+• Expire after access: 24 hours
+```
 
 ### # IPdata Lookup Table
 
-• Title: IPdata<br/>
-• Description: Allows you to lookup the approximate location of any IP Address and also provide, aggregated Open Source threat intelligence data, etc.<br/>
-• Name: ipdata<br/>
-
+```
+• Title: IPdata
+• Description: Allows you to lookup the approximate location of any IP Address and also provide, aggregated Open Source threat intelligence data, etc.
+• Name: ipdata
+```
 
 
 
