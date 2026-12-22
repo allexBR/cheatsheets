@@ -1,6 +1,6 @@
 ### # Configuring Wazuh log ingestion for Graylog:
 
-1. Graylog WebUI > Login> System (menu) > Inputs<br/>
+1. Graylog WebUI > Login > System (menu) > Inputs<br/>
 
 2. Start a new input by selecting: Raw/Plaintext TCP<br/>
 
