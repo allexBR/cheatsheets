@@ -6,6 +6,8 @@
 
 2. Start a new input by selecting: Raw/Plaintext TCP and click Launch new input buttom<br/>
 
+<img width="1047" height="772" alt="image" src="https://github.com/user-attachments/assets/2dfcff67-aa02-4e09-8f67-de7d6e565814" /><br/>
+
 <img width="1620" height="1027" alt="image" src="https://github.com/user-attachments/assets/004b46d6-a91c-40d8-8fe4-5396a818fd0c" /><br/>
 
 <br/>
