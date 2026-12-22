@@ -1,6 +1,6 @@
 ### # Adding Threat Intelligence Plugins:
 
-Graylog WebUI > System (menu) > Content Packs
+1. Graylog WebUI > System (menu) > Content Packs
 
 <img width="962" height="487" alt="image" src="https://github.com/user-attachments/assets/405ba2cf-1cc8-4573-b286-c08697c5a083" /><br/>
 
@@ -20,7 +20,7 @@ Graylog WebUI > System (menu) > Content Packs
 
 ### # Creating Lookup Tables in Graylog:
 
-Graylog WebUI > System (menu) > Lookup Tables<br/>
+1. Graylog WebUI > System (menu) > Lookup Tables<br/>
 
 <img width="967" height="492" alt="image" src="https://github.com/user-attachments/assets/d25f21a1-511c-4fa6-afb3-7c4839cd54cb" /><br/>
 
@@ -32,7 +32,7 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 
 <br/>
 
-Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adapter
+2. Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adapter
 
 ### # IPdata Data Adapter
 
@@ -72,7 +72,7 @@ Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adap
 
 ---
 
-Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adapter
+3. Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adapter
 
 ### # Criminal IP Data Adapter
 
@@ -113,7 +113,7 @@ Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adap
 
 ---
 
-Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adapter
+4. Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adapter
 
 ### # AbuseIPDB Data Adapter
 
@@ -154,6 +154,8 @@ Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adap
 <br/>
 
 ---
+
+5. Graylog WebUI > System (menu) > Lookup Tables > Data Adapters > Create data adapter
 
 ### # GreyNoise Data Adapter
 
