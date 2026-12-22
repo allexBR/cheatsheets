@@ -64,8 +64,10 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 • Description: Allows you to lookup the approximate location of any IP Address and also provide, aggregated Open Source threat intelligence data, etc.
 • Name: ipdata
 ```
+<br/>
 
 ---
+<br/>
 
 ## Criminal IP Data Adapter ##
 
