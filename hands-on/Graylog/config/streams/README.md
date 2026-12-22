@@ -17,8 +17,8 @@
 
 <img width="1916" height="912" alt="image" src="https://github.com/user-attachments/assets/7212bc27-5b6d-4a17-982d-85105720a3bb" /><br/>
 
+<img width="1650" height="782" alt="image" src="https://github.com/user-attachments/assets/5de3a1d4-1e1e-45ac-8065-c4bc6b55488c" /><br/>
+
 • Field: log_type<br/>
 • Type: match exactly<br/>
 • Value: wazuh<br/>
-
-<img width="1650" height="782" alt="image" src="https://github.com/user-attachments/assets/5de3a1d4-1e1e-45ac-8065-c4bc6b55488c" /><br/>
