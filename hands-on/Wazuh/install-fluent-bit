@@ -58,11 +58,6 @@ nano /etc/fluent-bit/fluent-bit.conf
     Format  json_lines
     json_date_key true
 
-#[OUTPUT]
-#    Name stdout
-#    Match wazuh
-#    Format json_lines
-
 
 ------------------------------------------------------------------------------------------------------------------
 
