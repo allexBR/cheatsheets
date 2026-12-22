@@ -7,6 +7,7 @@
 • Index set: Wazuh Events<br/>
 • Select: Remove matches from ‘Default Stream’<br/>
 
+<br/>
 
 2. Graylog WebUI > Streams (menu) > Select 'Wazuh Alerts' box > Click on 'More' buttom > Select Quick Add Rule option<br/>
 
