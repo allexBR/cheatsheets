@@ -2,7 +2,7 @@
 
 1. Graylog WebUI > System (menu) > Indices<br/>
 
-<img width="962" height="782" alt="image" src="https://github.com/user-attachments/assets/320f5f8e-7b48-49ee-8a88-d282fdce814f" /><br/>
+<img width="962" height="367" alt="image" src="https://github.com/user-attachments/assets/dedd6b10-9f41-4724-9e81-05c85d7ef971" /><br/>
 
 2. Graylog WebUI > System (menu) > Indices > Create index set<br/>
 
