@@ -23,8 +23,6 @@
 • Index Replicas: 0<br/>
 • Field type refresh interval: 5 seconds<br/>
 
-<br/>
-
 ### # Rotation & Retention > Select: Legacy (Deprecated)<br/>
 
 • Rotation strategy: Index Size<br/>
