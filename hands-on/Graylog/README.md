@@ -122,7 +122,7 @@ apt-mark hold mongodb-org
 
 • Download the required package for OpenSearch deployment:
 ```
-cd /tmp && wget https://artifacts.opensearch.org/releases/bundle/opensearch/2.19.5/opensearch-2.19.5-linux-x64.deb
+cd /tmp && wget https://artifacts.opensearch.org/releases/bundle/opensearch/3.6.0/opensearch-3.6.0-linux-x64.deb
 ```
 <br/>
 
@@ -132,9 +132,9 @@ cd /tmp && wget https://artifacts.opensearch.org/releases/bundle/opensearch/2.19
 ```
 <br/>
 
-• Install OpenSearch 2.19.5:
+• Install OpenSearch 3.6.0:
 ```
-env OPENSEARCH_INITIAL_ADMIN_PASSWORD=<custom-admin-password> dpkg -i opensearch-2.19.5-linux-x64.deb
+env OPENSEARCH_INITIAL_ADMIN_PASSWORD=<custom-admin-password> dpkg -i opensearch-3.6.0-linux-x64.deb
 ```
 <br/>
 
