@@ -6,6 +6,8 @@
 
 <img width="687" height="841" alt="image" src="https://github.com/user-attachments/assets/e7f0d269-d4b1-4df2-af40-4597f0f27446" /><br/>
 
+<img width="687" height="840" alt="image" src="https://github.com/user-attachments/assets/86f7930b-ea09-424a-9bbe-b85a9787a380" /><br/>
+
 • Title: Wazuh Alerts<br/>
 • Description: Contains all Wazuh events that are forwarded via Fluent Bit<br/>
 • Index set: Wazuh Events<br/>
