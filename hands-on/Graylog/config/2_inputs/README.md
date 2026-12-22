@@ -35,6 +35,10 @@
 
 <br/>
 
+<br/>
+
+<br/>
+
 # Wazuh server (configuration)
 <br/>
 
@@ -99,11 +103,6 @@ nano /etc/fluent-bit/fluent-bit.conf
     Match wazuh
     Format  json_lines
     json_date_key true
-
-#[OUTPUT]
-#    Name stdout
-#    Match wazuh
-#    Format json_lines
 
 ```
 <br/>
