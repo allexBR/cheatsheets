@@ -22,7 +22,7 @@
 
 ### # IPdata Data Adapter
 
-Rule source:
+**Rule source:**
 ```
 rule "IPData IP Lookup"
 
