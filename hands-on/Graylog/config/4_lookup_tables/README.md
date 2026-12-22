@@ -104,6 +104,46 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 • Description: Helps uncover exposed assets, detect malicious infrastructure, and reduce risk by integrating context-rich threat intelligence.
 • Name: criminalip
 ```
+<br/>
 
+---
+<br/>
+
+## AbuseIPDB Data Adapter ##
+
+```
+• Configure Adapter: HTTP JSONPath
+```
+```
+• Title: AbuseIPDB
+• Description: 
+• Name: abuseipdb-api
+• Lookup URL: https://api.abuseipdb.com/api/v2/check?ipAddress=${key}&maxAgeInDays=180
+• Single value JSONPath: $.data.abuseConfidenceScore
+• Multi value JSONPath: $.data
+• HTTP Headers:
+	Name            Value
+	Key             <ABUSEIPDB_API_KEY>
+    Accept          application/json
+```
+
+## AbuseIPDB Cache ##
+
+```
+• Cache Type: Node-local, in-memory cache
+• Title: AbuseIPDB Cache
+• Description: 
+• Name: abuseipdb-api-cache
+• Maximum entries: 1000
+• Expire after access: 24 hours
+```
+
+## AbuseIPDB Lookup Table ##
+
+```
+• Title: AbuseIPDB
+• Description: Checks and identify IP addresses that have been associated with malicious activity online.
+• Name: abuseipdb
+```
 
 
