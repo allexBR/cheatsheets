@@ -22,7 +22,7 @@
 
 <br/>
 
-Graylog WebUI > Login> System (menu) > Inputs > Click on 'More' buttom > select 'Add static field'
+3. Graylog WebUI > Login> System (menu) > Inputs > Click on 'More' buttom > select 'Add static field'
 
 <br/>
 
