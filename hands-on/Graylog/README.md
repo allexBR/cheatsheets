@@ -216,10 +216,10 @@ systemctl start opensearch.service
 
 • Create an APT repository for Graylog:
 ```
-wget https://packages.graylog2.org/repo/packages/graylog-7.1-repository_latest.deb
+wget https://packages.graylog2.org/repo/packages/graylog-7.2-repository_latest.deb
 ```
 ```
-dpkg -i graylog-7.1-repository_latest.deb
+dpkg -i graylog-7.2-repository_latest.deb
 ```
 ```
 apt clean ; apt update
