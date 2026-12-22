@@ -4,7 +4,11 @@
 
 <img width="962" height="782" alt="image" src="https://github.com/user-attachments/assets/320f5f8e-7b48-49ee-8a88-d282fdce814f" /><br/>
 
+2. Graylog WebUI > System (menu) > Indices > Create index set<br/>
+
 <img width="1917" height="802" alt="image" src="https://github.com/user-attachments/assets/6c0b8349-7a19-4d54-8152-a81979e3fbe3" /><br/>
+
+4. Graylog WebUI > System (menu) > Indices > Create index set > Close Index Set Templates screen<br/>
 
 <img width="1917" height="927" alt="image" src="https://github.com/user-attachments/assets/e0ab909e-cadd-4106-9381-bde9294665d1" /><br/>
 
@@ -18,8 +22,6 @@
 • Index Shards: 4<br/>
 • Index Replicas: 0<br/>
 • Field type refresh interval: 5 seconds<br/>
-
-<br/>
 
 <br/>
 
