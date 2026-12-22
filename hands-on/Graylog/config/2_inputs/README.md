@@ -46,7 +46,7 @@
 # Wazuh server (configuration)
 <br/>
 
-### # Install Fluent Bit in Wazuh Manager:
+### # Install Fluent Bit in Wazuh Manager via CLI:
 
 <br/>
 
