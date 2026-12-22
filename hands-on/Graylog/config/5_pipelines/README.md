@@ -64,36 +64,24 @@ end
 
 ---
 
-### # Criminal-IP Pipeline Manage Rule
+### # GreyNoise Pipeline Manage Rule
 
 **Rule source:**
 ```
-rule "Criminal-IP Enrichment"
+rule "GreyNoise Enrichment"
 
 when
     has_field("data_srcip")
-    
+
 then
     let feed = lookup(
-        lookup_table: "criminalip",
+        lookup_table: "greynoise",
         key: to_string($message.data_srcip)
     );
 
-    let issues = to_map(feed["issues"]);
-    let score = to_map(feed["score"]);
-
-    set_field("intel_feed_criminalip_is_vpn", issues["is_vpn"]);
-    set_field("intel_feed_criminalip_is_cloud", issues["is_cloud"]);
-    set_field("intel_feed_criminalip_is_tor", issues["is_tor"]);
-    set_field("intel_feed_criminalip_is_proxy", issues["is_proxy"]);
-    set_field("intel_feed_criminalip_is_hosting", issues["is_hosting"]);
-    set_field("intel_feed_criminalip_is_mobile", issues["is_mobile"]);
-    set_field("intel_feed_criminalip_is_darkweb", issues["is_darkweb"]);
-    set_field("intel_feed_criminalip_is_scanner", issues["is_scanner"]);
-    set_field("intel_feed_criminalip_is_snort", issues["is_snort"]);
-
-    set_field("intel_feed_criminalip_score_inbound", score["inbound"]);
-    set_field("intel_feed_criminalip_score_outbound", score["outbound"]);
+    set_field("intel_feed_greynoise_classification", feed["classification"]);
+    set_field("intel_feed_greynoise_noise", feed["noise"]);
+    set_field("intel_feed_greynoise_riot", feed["riot"]);
 
 end
 ```
@@ -137,24 +125,36 @@ end
 
 ---
 
-### # GreyNoise Pipeline Manage Rule
+### # Criminal-IP Pipeline Manage Rule
 
 **Rule source:**
 ```
-rule "GreyNoise Enrichment"
+rule "Criminal-IP Enrichment"
 
 when
     has_field("data_srcip")
-
+    
 then
     let feed = lookup(
-        lookup_table: "greynoise",
+        lookup_table: "criminalip",
         key: to_string($message.data_srcip)
     );
 
-    set_field("intel_feed_greynoise_classification", feed["classification"]);
-    set_field("intel_feed_greynoise_noise", feed["noise"]);
-    set_field("intel_feed_greynoise_riot", feed["riot"]);
+    let issues = to_map(feed["issues"]);
+    let score = to_map(feed["score"]);
+
+    set_field("intel_feed_criminalip_is_vpn", issues["is_vpn"]);
+    set_field("intel_feed_criminalip_is_cloud", issues["is_cloud"]);
+    set_field("intel_feed_criminalip_is_tor", issues["is_tor"]);
+    set_field("intel_feed_criminalip_is_proxy", issues["is_proxy"]);
+    set_field("intel_feed_criminalip_is_hosting", issues["is_hosting"]);
+    set_field("intel_feed_criminalip_is_mobile", issues["is_mobile"]);
+    set_field("intel_feed_criminalip_is_darkweb", issues["is_darkweb"]);
+    set_field("intel_feed_criminalip_is_scanner", issues["is_scanner"]);
+    set_field("intel_feed_criminalip_is_snort", issues["is_snort"]);
+
+    set_field("intel_feed_criminalip_score_inbound", score["inbound"]);
+    set_field("intel_feed_criminalip_score_outbound", score["outbound"]);
 
 end
 ```
@@ -193,3 +193,10 @@ end
 ```
 ✅ Create rule
 ```
+
+<br/>
+
+3. System (menu) > Pipelines > Manage pipeline > Create pipeline
+
+<img width="1917" height="315" alt="image" src="https://github.com/user-attachments/assets/a0ee2bcf-6524-475c-a326-b02d0da7cf48" /><br/>
+
