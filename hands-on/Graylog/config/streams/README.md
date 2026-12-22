@@ -20,3 +20,5 @@
 • Field: log_type<br/>
 • Type: match exactly<br/>
 • Value: wazuh<br/>
+
+<img width="1650" height="782" alt="image" src="https://github.com/user-attachments/assets/5de3a1d4-1e1e-45ac-8065-c4bc6b55488c" /><br/>
