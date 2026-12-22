@@ -22,16 +22,43 @@
 
 ### # IPdata Data Adapter
 
+Rule source:
 ```
-• Data Adapter Type: HTTP JSONPath
+rule "IPData IP Lookup"
+
+when
+    has_field("data_srcip")
+    
+then
+    let geoinfo = lookup("ipdata", to_string($message.data_srcip));
+    set_field("geo_ipdata_country_name", geoinfo["country_name"]);
+    set_field("geo_ipdata_country_code", geoinfo["country_code"]);
+    set_field("geo_ipdata_continent_name", geoinfo["continent_name"]);
+    set_field("geo_ipdata_continent_code", geoinfo["continent_code"]);
+    set_field("geo_ipdata_latitude", geoinfo["latitude"]);
+    set_field("geo_ipdata_longitude", geoinfo["longitude"]);
+    set_field("geo_ipdata_city", geoinfo["city"]);
+    set_field("geo_ipdata_region", geoinfo["region"]);
+    set_field("geo_ipdata_country_flag", geoinfo["emoji_flag"]);
+
+    let asn = to_map(geoinfo["asn"]);
+    set_field("geo_ipdata_asn_code", asn["asn"]);
+    set_field("geo_ipdata_asn_name", asn["name"]);
+    set_field("geo_ipdata_asn_route", asn["route"]);
+    set_field("geo_ipdata_asn_type", asn["type"]);
+
+    let threat = to_map(geoinfo["threat"]);
+    set_field("intel_feed_ipdata_is_tor", threat["is_tor"]);
+    set_field("intel_feed_ipdata_is_proxy", threat["is_proxy"]);
+    set_field("intel_feed_ipdata_is_anonymous", threat["is_anonymous"]);
+    set_field("intel_feed_ipdata_is_known_attacker", threat["is_known_attacker"]);
+    set_field("intel_feed_ipdata_is_known_abuser", threat["is_known_abuser"]);
+    set_field("intel_feed_ipdata_is_threat", threat["is_threat"]);
+
+end
 ```
 ```
-• Title: IPdata
-• Description: 
-• Name: ipdata-api
-• Lookup URL: https://api.ipdata.co/${key}?api-key=<IPDATA_API_KEY>
-• Single value JSONPath: $.country_name
-• Multi value JSONPath: $
+Create Rule
 ```
 
 ### # IPdata Cache
