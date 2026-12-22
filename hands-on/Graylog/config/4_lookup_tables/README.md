@@ -1,6 +1,15 @@
-### # Configuring Wazuh log ingestion for Graylog:
+### # Adding Threat Intelligence Plugins:
 
-1. Graylog WebUI > Login > System (menu) > Inputs<br/>
+Graylog WebUI > System (menu) > Content Packs
+
+<img width="962" height="487" alt="image" src="https://github.com/user-attachments/assets/405ba2cf-1cc8-4573-b286-c08697c5a083" /><br/>
+
+> [!NOTE]
+> Install all available packages.<br/>
+
+### # Creating Lookup Tables in Graylog:
+
+Graylog WebUI > System (menu) > Lookup Tables<br/>
 
 
 
