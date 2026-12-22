@@ -40,8 +40,6 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 • Single value JSONPath: $.country_name<br/>
 • Multi value JSONPath: $<br/>
 
-<br/>
-
 ### # IPdata Cache
 
 • Cache Type: Node-local, in-memory cache<br/>
@@ -50,8 +48,6 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 • Name: ipdata-api-cache<br/>
 • Maximum entries: 1000<br/>
 • Expire after access: 24 hours<br/>
-
-<br/>
 
 ### # IPdata Lookup Table
 
