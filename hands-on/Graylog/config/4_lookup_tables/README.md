@@ -32,7 +32,7 @@ Graylog WebUI > System (menu) > Lookup Tables<br/>
 
 ### # IPdata Data Adapter
 
-• Configure Adapter: HTTP JSONPath<br/>
+• Data Adapter Type: HTTP JSONPath<br/>
 • Title: IPdata<br/>
 • Description: <br/>
 • Name: ipdata-api<br/>
